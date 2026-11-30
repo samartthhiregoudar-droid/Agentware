@@ -14,6 +14,8 @@ python -m venv .venv
 python -m pip install -e ".[dev]"
 ```
 
+The runtime dependencies are also listed in `requirements.txt`. Install them with `python -m pip install -r requirements.txt`. To register the `agentware` and `agentware-mcp` commands, install the project with `python -m pip install -e .`; use `python -m pip install -e ".[dev]"` to include pytest.
+
 The default library folder is `./data`. Set `AGENTWARE_DATA_DIR` or pass `--data-dir` before a command to use another folder. The library contains downloaded files in `papers/` and `reading-brief.md`; paper metadata, notes, kill-switch state, and audit events are stored in PostgreSQL.
 
 ## PostgreSQL
