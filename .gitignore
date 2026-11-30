@@ -1,0 +1,10 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.egg-info/
+data/papers/
+data/reading-brief.md
+data/runs/*
+!data/runs/45ea94e9-66a2-468e-89d5-7c2f073eedee/
+data/runs/45ea94e9-66a2-468e-89d5-7c2f073eedee/*
+!data/runs/45ea94e9-66a2-468e-89d5-7c2f073eedee/papers.bib

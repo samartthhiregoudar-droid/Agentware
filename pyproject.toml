@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentware-research-study"
+version = "0.1.0"
+description = "A safe academic research workflow"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3.0,<3", "pypdf>=4.0,<6", "psycopg[binary]>=3.2,<4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+agentware = "research_agent.cli:main"
+agentware-mcp = "research_agent.mcp_servers:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--import-mode=importlib"]
+
+[tool.setuptools]
+packages = ["research_agent"]
+
+[tool.setuptools.package-dir]
+research_agent = "."
